@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css">
+    <link rel="stylesheet" href="trukoo.css">
+    <link rel="stylesheet" href="truckoo.js ">
+    <title>trukoo</title>
+</head>
+
+  <header>
+    <div class="headbox">
+        <img src="photos/Daco_4198420.png" alt="trukoo" width="100"  >
+        <ul>
+         <a>for enterprise</a>
+          <a>delivery partners</a>
+      </ul>
+      <div class="login">
+        <a href="#" class="btn">Login</a>
+        <a href="#" class="btn">Sign up</a>
+    </div>
+  </header>  
+<body>
+
+  <div id="map" style="height:400px;"></div>
+<link rel="stylesheet" href="https://unpkg.com/leaflet/dist/leaflet.css" />
+<script src="https://unpkg.com/leaflet/dist/leaflet.js"></script>
+
+<script>
+  var map = L.map('map').setView([28.6139, 77.2090], 13); // Delhi
+
+  L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png', {
+    attribution: '&copy; OpenStreetMap contributors'
+  }).addTo(map);
+
+  var marker = L.marker([28.6139, 77.2090]).addTo(map);
+
+  map.on('click', function(e) {
+    marker.setLatLng(e.latlng);
+    alert("You selected: " + e.latlng.lat + ", " + e.latlng.lng);
+  });
+</script>
+
+<input type="text" id="pickup" placeholder="Pickup Address">
+<input type="text" id="drop" placeholder="Drop Address">
+<button onclick="calculateFare()">Get Fare</button>
+<hr>
+<div class="container">
+   <h1>Our Services</h1>
+   <div class="threewheelers">
+     <div class="threewheeler">
+       <h1>three wheeler</h1>
+       <p>for house loading,elevators,etc.</p>
+       <img src="./photos/OIP (3).webp"/>
+       <button class="btn">Booknow</button>
+     </div>
+     <div class="threewheeler">
+       <h1> two wheeler</h1>
+       <p>for parcel</p>
+       <img src="photos/OIP (2).webp" alt="">
+       <button class="btn">booknow</button>
+     </div>
+     <div class="threewheeler">
+       <h1>r</h1>
+       <p>for house loading,elevators,etc.</p>
+       <img src="./photos/OIP (3).webp"/>
+       <button class="btn">Booknow</button>
+     </div>
+     <div class="threewheeler">
+       <h1>ev</h1>
+       <p>for house loading,elevators,etc.</p>
+       <img src="./photos/OIP (3).webp"/>
+       <button class="btn">Booknow</button>
+     </div>
+      
+    </div> 
+
+  </div>
+</div>
+<footer>
+  <div class="footpanel_1">BACK TO TOP </div>
+  <div class="footer">
+    <h1 class="contact">CONTACT US</h1>
+     <ul>
+      <li>Fast service</li>
+      <li>Safe deliever</li>
+      <li>Easy to access</li>
+      <li>100% garantor</li>
+     </ul>
+  </div>
+  <div class="footpanel_3"> 
+    <p>@2025 TRUCKOO . All right reserved.</p>
+  </div>
+
+</footer>                                     
+</body>
+</html>
